@@ -1,5 +1,5 @@
 # Crypto-Staking-Simulation-Tool
-#This Python script simulates the long-term growth of a cryptocurrency investment that includes staking rewards and price volatility. It fetches real-time crypto prices from the CoinGecko API, models daily price changes based on user-defined annual growth and volatility, and calculates compound staking rewards over time. The results are visualized with Matplotlib, showing both the simulated crypto price and portfolio value growth across the selected investment horizon.
+# This Python script simulates the long-term growth of a cryptocurrency investment that includes staking rewards and price volatility. It fetches real-time crypto prices from the CoinGecko API, models daily price changes based on user-defined annual growth and volatility, and calculates compound staking rewards over time. The results are visualized with Matplotlib, showing both the simulated crypto price and portfolio value growth across the selected investment horizon.
 
 
 
